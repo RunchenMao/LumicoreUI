@@ -1,0 +1,33 @@
+.sidebar[b-2bna1vwyr6] {
+    margin-top: 60px;
+    position: fixed; /* ⭐ 悬浮关键 */
+    top: 0;
+    left: 0;
+    height: 100vh;
+    width: fit-content;
+    min-width: 60px;
+    max-width: 300px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 1rem 0.5rem;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(8px);
+    border-right: 1px solid rgba(255,255,255,0.05);
+    z-index: 1000; /* ⭐ 防止被盖住 */
+}
+.sidebar-item[b-2bna1vwyr6] {
+    white-space: nowrap; /* 不换行，保证宽度由最长内容决定 */
+
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    color: #cbd5f5;
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+    .sidebar-item:hover[b-2bna1vwyr6] {
+        background: rgba(255,255,255,0.08);
+        color: #fff;
+    }

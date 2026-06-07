@@ -1,0 +1,19 @@
+﻿<nav class="top-menu">
+    <button class="icon-btn" @onclick="Toggle">
+        <img src="images/sidebar.png" alt="菜单" class="icon-img" />
+    </button>
+    <button class="menu-btn">首页</button>
+@*     <button class="menu-btn">产品</button>
+    <button class="menu-btn">关于</button>
+    <button class="menu-btn">联系</button> *@
+</nav>
+
+@code {
+    [Parameter]
+    public EventCallback OnToggleSidebar { get; set; }
+
+    private async Task Toggle()
+    {
+        await OnToggleSidebar.InvokeAsync();
+    }
+}

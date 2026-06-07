@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Lumicore_Model\Lumicore_Model.csproj" />
+    <ProjectReference Include="..\Lumicore_Service\Lumicore_Service.csproj" />
+  </ItemGroup>
+
+</Project>

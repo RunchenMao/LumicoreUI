@@ -1,0 +1,15 @@
+C:\Project\ProjectLumicore\Page\Lumicore_Service\bin\Debug\net9.0\Lumicore_Service.deps.json
+C:\Project\ProjectLumicore\Page\Lumicore_Service\bin\Debug\net9.0\Lumicore_Service.dll
+C:\Project\ProjectLumicore\Page\Lumicore_Service\bin\Debug\net9.0\Lumicore_Service.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_Service\bin\Debug\net9.0\Lumicore_Model.dll
+C:\Project\ProjectLumicore\Page\Lumicore_Service\bin\Debug\net9.0\Lumicore_Model.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_Service\obj\Debug\net9.0\Lumicore_Service.csproj.AssemblyReference.cache
+C:\Project\ProjectLumicore\Page\Lumicore_Service\obj\Debug\net9.0\Lumicore_Service.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\ProjectLumicore\Page\Lumicore_Service\obj\Debug\net9.0\Lumicore_Service.AssemblyInfoInputs.cache
+C:\Project\ProjectLumicore\Page\Lumicore_Service\obj\Debug\net9.0\Lumicore_Service.AssemblyInfo.cs
+C:\Project\ProjectLumicore\Page\Lumicore_Service\obj\Debug\net9.0\Lumicore_Service.csproj.CoreCompileInputs.cache
+C:\Project\ProjectLumicore\Page\Lumicore_Service\obj\Debug\net9.0\Lumicore.B1108BC1.Up2Date
+C:\Project\ProjectLumicore\Page\Lumicore_Service\obj\Debug\net9.0\Lumicore_Service.dll
+C:\Project\ProjectLumicore\Page\Lumicore_Service\obj\Debug\net9.0\refint\Lumicore_Service.dll
+C:\Project\ProjectLumicore\Page\Lumicore_Service\obj\Debug\net9.0\Lumicore_Service.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_Service\obj\Debug\net9.0\ref\Lumicore_Service.dll

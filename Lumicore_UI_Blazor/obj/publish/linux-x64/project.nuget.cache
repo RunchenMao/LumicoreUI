@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "sO7ywLFq4GQ=",
+  "success": true,
+  "projectFilePath": "C:\\Project\\ProjectLumicore\\Page\\Lumicore_UI_Blazor\\Lumicore_UI_Blazor.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\xnodeJapan\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.7\\microsoft.extensions.dependencyinjection.abstractions.10.0.7.nupkg.sha512",
+    "C:\\Users\\xnodeJapan\\.nuget\\packages\\microsoft.extensions.options\\10.0.7\\microsoft.extensions.options.10.0.7.nupkg.sha512",
+    "C:\\Users\\xnodeJapan\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.7\\microsoft.extensions.primitives.10.0.7.nupkg.sha512",
+    "C:\\Users\\xnodeJapan\\.nuget\\packages\\microsoft.netcore.app.host.linux-x64\\9.0.8\\microsoft.netcore.app.host.linux-x64.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}

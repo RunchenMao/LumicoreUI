@@ -1,0 +1,24 @@
+﻿@page "/"
+@using Lumicore_UI_Blazor.Components.Pages
+@rendermode @(new InteractiveServerRenderMode(prerender: false))
+<TopMenu OnToggleSidebar="ToggleSidebar" />
+
+<div class="layout">
+    <div class="content">
+        <Image_Base />
+    </div>
+    <div class="sidebar @(isSidebarVisible ? "show" : "hide")">
+        <Sidebar />
+    </div>
+
+</div>
+
+
+@code {
+    private bool isSidebarVisible = false;
+
+    private void ToggleSidebar()
+    {
+        isSidebarVisible = !isSidebarVisible;
+    }
+}

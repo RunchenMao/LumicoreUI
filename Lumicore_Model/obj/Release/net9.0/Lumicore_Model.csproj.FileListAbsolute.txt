@@ -1,0 +1,11 @@
+C:\Project\ProjectLumicore\Page\Lumicore_Model\bin\Release\net9.0\Lumicore_Model.deps.json
+C:\Project\ProjectLumicore\Page\Lumicore_Model\bin\Release\net9.0\Lumicore_Model.dll
+C:\Project\ProjectLumicore\Page\Lumicore_Model\bin\Release\net9.0\Lumicore_Model.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.AssemblyInfoInputs.cache
+C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.AssemblyInfo.cs
+C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.csproj.CoreCompileInputs.cache
+C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.dll
+C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\refint\Lumicore_Model.dll
+C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\ref\Lumicore_Model.dll

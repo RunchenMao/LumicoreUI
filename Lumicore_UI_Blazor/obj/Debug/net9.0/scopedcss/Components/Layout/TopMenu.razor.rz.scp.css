@@ -1,0 +1,81 @@
+.top-menu[b-0910i2dc19] {
+    width: 100%;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 0 2rem;
+    position: fixed;
+    top: 0;
+    left: 0;
+    /* 🌑 更深的暗色玻璃 */
+    background: rgba(0, 0, 0, 0.85); /* 纯黑 */
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 6px 30px rgba(0, 0, 0, 0.6);
+    z-index: 1000;
+}
+
+.menu-btn[b-0910i2dc19] {
+    color: #e5e7eb; /* 浅灰文字 */
+    background: transparent;
+    border: 1px solid transparent;
+    padding: 0.5rem 1.2rem;
+    font-size: 0.95rem;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+    border-radius: 10px;
+    transition: all 0.25s ease, transform 0.15s ease;
+}
+
+    /* 🖱 悬浮效果 */
+    .menu-btn:hover[b-0910i2dc19] {
+        color: #ffffff;
+        background: rgba(255, 255, 255, 0.08);
+        border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    /* 🔘 点击感 */
+    .menu-btn:active[b-0910i2dc19] {
+        transform: scale(0.96);
+    }
+
+    /* ⭐ 当前选中（建议配合 NavLink 使用） */
+    .menu-btn.active[b-0910i2dc19] {
+        color: #fff;
+        background: linear-gradient(135deg, #3b82f6, #6366f1);
+        border: none;
+        box-shadow: 0 4px 12px rgba(59, 130, 246, 0.4);
+    }
+
+
+.icon-btn[b-0910i2dc19] {
+    width: 100px;
+    height: 100px;
+    border: none;
+    background: transparent; /* 按钮透明 */
+    padding: 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.icon-img[b-0910i2dc19] {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: transparent; /* 图片容器透明 */
+}
+
+    /* ❗ 完全禁用 hover 视觉变化 */
+    .icon-btn:hover[b-0910i2dc19] {
+        background: transparent;
+        color: #9ca3af;
+    }
+
+    /* 可选：点击微弱反馈（不想要可以删） */
+    .icon-btn:active[b-0910i2dc19] {
+        transform: scale(0.92);
+    }

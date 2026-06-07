@@ -1,0 +1,65 @@
+is_global = true
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = Lumicore_UI_Blazor
+build_property.RootNamespace = Lumicore_UI_Blazor
+build_property.ProjectDir = C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Project/ProjectLumicore/Page/Lumicore_UI_Blazor/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Project/ProjectLumicore/Page/Lumicore_UI_Blazor/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Project/ProjectLumicore/Page/Lumicore_UI_Blazor/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Project/ProjectLumicore/Page/Lumicore_UI_Blazor/Components/Layout/Base.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcQmFzZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-scvqo2pnsc
+
+[C:/Project/ProjectLumicore/Page/Lumicore_UI_Blazor/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-s3xegaosx1
+
+[C:/Project/ProjectLumicore/Page/Lumicore_UI_Blazor/Components/Layout/Sidebar.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcU2lkZWJhci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-2bna1vwyr6
+
+[C:/Project/ProjectLumicore/Page/Lumicore_UI_Blazor/Components/Layout/TopMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcVG9wTWVudS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-0910i2dc19
+
+[C:/Project/ProjectLumicore/Page/Lumicore_UI_Blazor/Components/Pages/ImageContent.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJbWFnZUNvbnRlbnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-v8vqhcebnt
+
+[C:/Project/ProjectLumicore/Page/Lumicore_UI_Blazor/Components/Pages/ImageList.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJbWFnZUxpc3QucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = b-kua47nb8kc
+
+[C:/Project/ProjectLumicore/Page/Lumicore_UI_Blazor/Components/Pages/Image_Base.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xJbWFnZV9CYXNlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-mhwtu4eh7x
+
+[C:/Project/ProjectLumicore/Page/Lumicore_UI_Blazor/Components/Pages/Modal/ImageSingle_Modal.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xNb2RhbFxJbWFnZVNpbmdsZV9Nb2RhbC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = b-vthdl5nx71

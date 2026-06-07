@@ -1,0 +1,127 @@
+﻿@using Lumicore_Model.Dto
+@using Lumicore_UI_Blazor.Components.Pages.Modal
+
+@using Lumicore_ViewModel.ImageContent
+
+@inject ImageContent_ViewModel ViewModel
+
+<h3>Image_Base</h3>
+
+@if (_data == null)
+{
+    <div>Loading...</div>
+}
+else
+{
+    <div class="date-nav top-nav">
+        <button @onclick="Previous">↑</button>
+    </div>
+
+    @foreach (var group in _data)
+    {
+        <ImageList Group="group"
+                   OnImageClick="ShowImageModal" />
+    }
+
+    <div class="date-nav bottom-nav">
+        <button @onclick="Next">↓</button>
+    </div>
+}
+
+@if (_showModal && _selectedImage != null)
+{
+    <ImageSingle_Modal
+        Image="_selectedImage"
+        OnClose="CloseModal" />
+}
+
+@code {
+    public Image_Base()
+    {
+        Console.WriteLine("Constructor");
+    }
+    private List<ImageDateTimeInfoDto>? _data;
+
+    private DateTime _currentDate = DateTime.Today;
+
+    private bool _showModal;
+
+    private ImageMiniInfoDto? _selectedImage;
+
+    protected override async Task OnInitializedAsync()
+    {
+        Console.WriteLine($"Init {DateTime.Now:HH:mm:ss.fff}");
+        _data = await ViewModel.LoadData(_currentDate);
+    }
+
+    private void ShowImageModal(ImageMiniInfoDto image)
+    {
+        _selectedImage = image;
+        _showModal = true;
+    }
+
+    private void CloseModal()
+    {
+        _showModal = false;
+        _selectedImage = null;
+    }
+
+
+    private async Task Previous()
+    {
+        if (_data == null || !_data.Any())
+            return;
+
+        var maxDate = _data
+            .Select(x => DateTime.TryParse(x.DateTimeOriginal, out var dt) ? dt : (DateTime?)null)
+            .Where(x => x.HasValue)
+            .Max();
+
+        if (maxDate == null)
+            return;
+
+        var nextDate = maxDate.Value.AddDays(1);
+
+        var result = await ViewModel.PreviousData(nextDate);
+        if (result?.Any() != true)
+        {
+            return;
+        }
+        if (result != null)
+        {
+            _currentDate = nextDate;
+            _data = result;
+        }
+
+
+    }
+
+    private async Task Next()
+    {
+        if (_data == null || !_data.Any())
+            return;
+
+        var minDate = _data
+            .Select(x => DateTime.TryParse(x.DateTimeOriginal, out var dt) ? dt : (DateTime?)null)
+            .Where(x => x.HasValue)
+            .Min();
+
+        if (minDate == null)
+            return;
+
+        var nextDate = minDate.Value.AddDays(-1);
+
+        var result = await ViewModel.NextData(nextDate);
+
+        if (result?.Any() != true)
+        {
+            return;
+        }
+        if (result != null)
+        {
+            _currentDate = nextDate;
+            _data = result;
+        }
+
+    }
+}

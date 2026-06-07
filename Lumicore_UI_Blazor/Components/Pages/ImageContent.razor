@@ -1,0 +1,34 @@
+﻿@using Lumicore_Model.Dto
+
+<div class="image-card" @onclick="OnClick">
+
+    <img loading="lazy"
+         src="@($"data:image/jpeg;base64,{Image?.Base64}")"
+         alt="@Image?.FileName" />
+
+    <div class="image-overlay">
+
+        <div class="image-chip">
+            @Image?.LensInfo
+        </div>
+
+    </div>
+
+</div>
+
+@code {
+
+    [Parameter]
+    public ImageMiniInfoDto? Image { get; set; }
+
+    [Parameter]
+    public EventCallback<ImageMiniInfoDto> OnImageClick { get; set; }
+
+    private async Task OnClick()
+    {
+        if (Image != null)
+        {
+            await OnImageClick.InvokeAsync(Image);
+        }
+    }
+}

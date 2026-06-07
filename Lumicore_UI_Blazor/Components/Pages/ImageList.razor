@@ -1,0 +1,48 @@
+﻿@using Lumicore_Model.Dto
+
+<div class="image-list-container">
+
+    @if (Group != null)
+    {
+        <section class="date-group">
+
+            <div class="date-header">
+                @FormatDate(Group.DateTimeOriginal)
+            </div>
+
+            <div class="image-grid">
+
+                @foreach (var image in Group.ImageMiniInfoList)
+                {
+                    <ImageContent Image="@image"
+                                  OnImageClick="HandleImageClick" />
+                }
+
+            </div>
+
+        </section>
+    }
+
+</div>
+
+@code {
+
+    [Parameter]
+    public ImageDateTimeInfoDto? Group { get; set; }
+
+    [Parameter]
+    public EventCallback<ImageMiniInfoDto> OnImageClick { get; set; }
+
+    private async Task HandleImageClick(ImageMiniInfoDto image)
+    {
+        await OnImageClick.InvokeAsync(image);
+    }
+
+    private string FormatDate(string? raw)
+    {
+        if (DateTime.TryParse(raw, out var dt))
+            return dt.ToString("yyyy-MM-dd");
+
+        return raw ?? "";
+    }
+}

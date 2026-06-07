@@ -1,0 +1,26 @@
+.date-nav[b-mhwtu4eh7x] {
+    display: flex;
+    justify-content: center;
+    margin: 16px 0;
+}
+
+.top-nav[b-mhwtu4eh7x] {
+    margin-top: 40px;
+}
+
+.date-nav button[b-mhwtu4eh7x] {
+    width: 52px;
+    height: 52px;
+    border: none;
+    border-radius: 50%;
+    background: rgba(40,40,40,.85);
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: all .2s;
+}
+
+    .date-nav button:hover[b-mhwtu4eh7x] {
+        transform: scale(1.08);
+        background: rgba(60,60,60,.95);
+    }

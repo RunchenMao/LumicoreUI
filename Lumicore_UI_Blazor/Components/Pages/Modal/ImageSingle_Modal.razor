@@ -1,0 +1,114 @@
+﻿@using Lumicore_Model.Dto
+@using Lumicore_ViewModel.ImageContent
+
+@inject ImageSingle_Modal_ViewModel ViewModel
+
+<div class="modal-overlay" @onclick="Close">
+
+    <div class="modal-content"
+         @onclick:stopPropagation="true">
+
+        <button class="back-btn"
+                @onclick="Close">
+            返回
+        </button>
+
+        @if (_data == null)
+        {
+            <img src="@($"data:image/jpeg;base64,{Image?.Base64}")"
+                 class="preview-image preview-loading" />
+
+            <div class="image-info-glass loading-info">
+
+                <div class="info-item">
+                    <span class="label">焦距</span>
+                    <span class="value shimmer-text">--</span>
+                </div>
+
+                <div class="info-divider"></div>
+
+                <div class="info-item">
+                    <span class="label">ISO</span>
+                    <span class="value shimmer-text">--</span>
+                </div>
+
+                <div class="info-divider"></div>
+
+                <div class="info-item lens">
+                    <span class="label">镜头</span>
+                    <span class="value shimmer-text">
+                        Loading...
+                    </span>
+                </div>
+
+            </div>
+        }
+        else
+        {
+            <img src="@($"data:image/jpeg;base64,{_data.Base64}")"
+                 class="preview-image preview-loaded" />
+
+            <div class="image-info-glass">
+
+                <div class="info-item">
+                    <span class="label">焦距</span>
+                    <span class="value">
+                        @_data.FocalLength
+                    </span>
+                </div>
+
+                <div class="info-divider"></div>
+
+                <div class="info-item">
+                    <span class="label">ISO</span>
+                    <span class="value">
+                        @_data.Iso
+                    </span>
+                </div>
+
+                <div class="info-divider"></div>
+
+                <div class="info-item lens">
+                    <span class="label">镜头</span>
+                    <span class="value">
+                        @_data.LensInfo
+                    </span>
+                </div>
+
+            </div>
+        }
+
+    </div>
+
+</div>
+
+@code {
+
+    [Parameter]
+    public ImageMiniInfoDto? Image { get; set; }
+
+    [Parameter]
+    public EventCallback OnClose { get; set; }
+
+    private ImageLargeInfoDto? _data;
+
+    protected override void OnInitialized()
+    {
+        _ = LoadImageAsync();
+    }
+
+    private async Task LoadImageAsync()
+    {
+        if (Image == null)
+            return;
+
+        _data = await ViewModel.LoadData(Image.FilePath);
+
+        await InvokeAsync(StateHasChanged);
+    }
+
+    private async Task Close()
+    {
+        await OnClose.InvokeAsync();
+    }
+}

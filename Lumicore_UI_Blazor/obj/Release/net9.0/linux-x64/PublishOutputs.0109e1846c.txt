@@ -1,0 +1,16 @@
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Lumicore_UI_Blazor
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\appsettings.Development.json
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\appsettings.json
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Lumicore_UI_Blazor.dll
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Lumicore_UI_Blazor.deps.json
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Lumicore_UI_Blazor.runtimeconfig.json
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Lumicore_UI_Blazor.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Microsoft.Extensions.Options.dll
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Microsoft.Extensions.Primitives.dll
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Lumicore_Model.dll
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Lumicore_Service.dll
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Lumicore_ViewModel.dll
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Lumicore_Model.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Lumicore_Service.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\obj\Release\net9.0\linux-x64\PubTmp\Out\Lumicore_ViewModel.pdb

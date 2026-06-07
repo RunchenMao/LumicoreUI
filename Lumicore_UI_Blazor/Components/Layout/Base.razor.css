@@ -1,0 +1,28 @@
+﻿.layout {
+    position: relative;
+}
+
+/* Sidebar 固定在左侧 */
+.sidebar {
+    position: fixed; /* 👈 关键 */
+    left: 0;
+    top: 0;
+    bottom: 0;
+    width: 300px;
+
+    transform: translateX(0);
+    transition: transform 0.5s ease;
+}
+
+    /* 隐藏（完全滑出屏幕） */
+    .sidebar.hide {
+        transform: translateX(-100%);
+    }
+
+/* 内容区 */
+.content {
+    padding: 0 15px; /* 左右内边距 */
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+

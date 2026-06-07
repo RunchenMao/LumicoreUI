@@ -1,0 +1,17 @@
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\bin\Release\net9.0\Lumicore_ViewModel.deps.json
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\bin\Release\net9.0\Lumicore_ViewModel.dll
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\bin\Release\net9.0\Lumicore_ViewModel.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\bin\Release\net9.0\Lumicore_Model.dll
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\bin\Release\net9.0\Lumicore_Service.dll
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\bin\Release\net9.0\Lumicore_Model.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\bin\Release\net9.0\Lumicore_Service.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\obj\Release\net9.0\Lumicore_ViewModel.csproj.AssemblyReference.cache
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\obj\Release\net9.0\Lumicore_ViewModel.GeneratedMSBuildEditorConfig.editorconfig
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\obj\Release\net9.0\Lumicore_ViewModel.AssemblyInfoInputs.cache
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\obj\Release\net9.0\Lumicore_ViewModel.AssemblyInfo.cs
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\obj\Release\net9.0\Lumicore_ViewModel.csproj.CoreCompileInputs.cache
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\obj\Release\net9.0\Lumicore.831AA8DC.Up2Date
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\obj\Release\net9.0\Lumicore_ViewModel.dll
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\obj\Release\net9.0\refint\Lumicore_ViewModel.dll
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\obj\Release\net9.0\Lumicore_ViewModel.pdb
+C:\Project\ProjectLumicore\Page\Lumicore_ViewModel\obj\Release\net9.0\ref\Lumicore_ViewModel.dll

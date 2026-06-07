@@ -1,0 +1,43 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36408.4
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lumicore_UI_Blazor", "Lumicore_UI_Blazor.csproj", "{D0C06604-9E6C-474A-9241-5F3478E8948A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lumicore_Model", "..\Lumicore_Model\Lumicore_Model.csproj", "{CA2B00AF-96D4-44E5-9605-90947DCEFE80}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lumicore_ViewModel", "..\Lumicore_ViewModel\Lumicore_ViewModel.csproj", "{D4E5E8DC-68DA-4FC5-B20F-A01E949FCB6D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Lumicore_Service", "..\Lumicore_Service\Lumicore_Service.csproj", "{EF8F1ED5-4BFE-4D6B-8696-E41E04C85807}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0C06604-9E6C-474A-9241-5F3478E8948A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0C06604-9E6C-474A-9241-5F3478E8948A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0C06604-9E6C-474A-9241-5F3478E8948A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0C06604-9E6C-474A-9241-5F3478E8948A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CA2B00AF-96D4-44E5-9605-90947DCEFE80}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CA2B00AF-96D4-44E5-9605-90947DCEFE80}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CA2B00AF-96D4-44E5-9605-90947DCEFE80}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CA2B00AF-96D4-44E5-9605-90947DCEFE80}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D4E5E8DC-68DA-4FC5-B20F-A01E949FCB6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D4E5E8DC-68DA-4FC5-B20F-A01E949FCB6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D4E5E8DC-68DA-4FC5-B20F-A01E949FCB6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D4E5E8DC-68DA-4FC5-B20F-A01E949FCB6D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF8F1ED5-4BFE-4D6B-8696-E41E04C85807}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF8F1ED5-4BFE-4D6B-8696-E41E04C85807}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF8F1ED5-4BFE-4D6B-8696-E41E04C85807}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF8F1ED5-4BFE-4D6B-8696-E41E04C85807}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {832E0316-4979-4095-9C4F-A585985DBDA2}
+	EndGlobalSection
+EndGlobal

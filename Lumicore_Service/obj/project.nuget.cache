@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "dgSpecHash": "Te8wmPlth8s=",
+  "dgSpecHash": "jYwMinppTPQ=",
   "success": true,
-  "projectFilePath": "C:\\GitRepository\\Lumicore\\LumicoreUI\\Lumicore_Service\\Lumicore_Service.csproj",
+  "projectFilePath": "C:\\Git\\LumicoreUI\\Lumicore_Service\\Lumicore_Service.csproj",
   "expectedPackageFiles": [
-    "C:\\Users\\xnodeJapan\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.7\\microsoft.extensions.dependencyinjection.abstractions.10.0.7.nupkg.sha512",
-    "C:\\Users\\xnodeJapan\\.nuget\\packages\\microsoft.extensions.options\\10.0.7\\microsoft.extensions.options.10.0.7.nupkg.sha512",
-    "C:\\Users\\xnodeJapan\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.7\\microsoft.extensions.primitives.10.0.7.nupkg.sha512"
+    "C:\\Users\\xnodejapan\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\10.0.7\\microsoft.extensions.dependencyinjection.abstractions.10.0.7.nupkg.sha512",
+    "C:\\Users\\xnodejapan\\.nuget\\packages\\microsoft.extensions.options\\10.0.7\\microsoft.extensions.options.10.0.7.nupkg.sha512",
+    "C:\\Users\\xnodejapan\\.nuget\\packages\\microsoft.extensions.primitives\\10.0.7\\microsoft.extensions.primitives.10.0.7.nupkg.sha512"
   ],
   "logs": []
 }

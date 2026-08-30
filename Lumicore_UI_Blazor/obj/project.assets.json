@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
     "net9.0": {
       "Microsoft.Extensions.DependencyInjection.Abstractions/10.0.7": {
@@ -225,23 +225,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\xnodeJapan\\.nuget\\packages\\": {},
+    "C:\\Users\\xnodejapan\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\GitRepository\\Lumicore\\LumicoreUI\\Lumicore_UI_Blazor\\Lumicore_UI_Blazor.csproj",
+      "projectUniqueName": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Lumicore_UI_Blazor.csproj",
       "projectName": "Lumicore_UI_Blazor",
-      "projectPath": "C:\\GitRepository\\Lumicore\\LumicoreUI\\Lumicore_UI_Blazor\\Lumicore_UI_Blazor.csproj",
-      "packagesPath": "C:\\Users\\xnodeJapan\\.nuget\\packages\\",
-      "outputPath": "C:\\GitRepository\\Lumicore\\LumicoreUI\\Lumicore_UI_Blazor\\obj\\",
+      "projectPath": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Lumicore_UI_Blazor.csproj",
+      "packagesPath": "C:\\Users\\xnodejapan\\.nuget\\packages\\",
+      "outputPath": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\xnodeJapan\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\xnodejapan\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -250,21 +250,21 @@
       ],
       "sources": {
         "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
         "net9.0": {
+          "framework": "net9.0",
           "targetAlias": "net9.0",
           "projectReferences": {
-            "C:\\GitRepository\\Lumicore\\LumicoreUI\\Lumicore_Model\\Lumicore_Model.csproj": {
-              "projectPath": "C:\\GitRepository\\Lumicore\\LumicoreUI\\Lumicore_Model\\Lumicore_Model.csproj"
+            "C:\\Git\\LumicoreUI\\Lumicore_Model\\Lumicore_Model.csproj": {
+              "projectPath": "C:\\Git\\LumicoreUI\\Lumicore_Model\\Lumicore_Model.csproj"
             },
-            "C:\\GitRepository\\Lumicore\\LumicoreUI\\Lumicore_Service\\Lumicore_Service.csproj": {
-              "projectPath": "C:\\GitRepository\\Lumicore\\LumicoreUI\\Lumicore_Service\\Lumicore_Service.csproj"
+            "C:\\Git\\LumicoreUI\\Lumicore_Service\\Lumicore_Service.csproj": {
+              "projectPath": "C:\\Git\\LumicoreUI\\Lumicore_Service\\Lumicore_Service.csproj"
             },
-            "C:\\GitRepository\\Lumicore\\LumicoreUI\\Lumicore_ViewModel\\Lumicore_ViewModel.csproj": {
-              "projectPath": "C:\\GitRepository\\Lumicore\\LumicoreUI\\Lumicore_ViewModel\\Lumicore_ViewModel.csproj"
+            "C:\\Git\\LumicoreUI\\Lumicore_ViewModel\\Lumicore_ViewModel.csproj": {
+              "projectPath": "C:\\Git\\LumicoreUI\\Lumicore_ViewModel\\Lumicore_ViewModel.csproj"
             }
           }
         }
@@ -279,10 +279,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "10.0.300"
     },
     "frameworks": {
       "net9.0": {
+        "framework": "net9.0",
         "targetAlias": "net9.0",
         "imports": [
           "net461",
@@ -303,7 +304,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.301/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

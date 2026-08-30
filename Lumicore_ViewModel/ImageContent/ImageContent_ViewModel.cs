@@ -12,20 +12,20 @@ namespace Lumicore_ViewModel.ImageContent
             _apiService = apiService;
         }
 
-        public async Task<List<ImageDateTimeInfoDto>> LoadData(DateTime date)
+        public async Task<List<ImageDateGroupDto>> LoadData(DateTime date)
         {
-            List<ImageDateTimeInfoDto> ImageDateTimeList = await _apiService.GetImagesByDateNextAsync(date.ToString("yyyy-MM-dd"));
+            List<ImageDateGroupDto> ImageDateTimeList = await _apiService.GetImagesByDateNextAsync(date.ToString("yyyy-MM-dd"));
             return ImageDateTimeList;
         }
 
-        public async Task<List<ImageDateTimeInfoDto>> PreviousData(DateTime date)
+        public async Task<List<ImageDateGroupDto>> PreviousData(DateTime date)
         {
-            List<ImageDateTimeInfoDto> ImageDateTimeList = await _apiService.GetImagesByDatePreviousAsync(date.ToString("yyyy-MM-dd"));
+            List<ImageDateGroupDto> ImageDateTimeList = await _apiService.GetImagesByDatePreviousAsync(date.ToString("yyyy-MM-dd"));
             return ImageDateTimeList;
         }
-        public async Task<List<ImageDateTimeInfoDto>> NextData(DateTime date)
+        public async Task<List<ImageDateGroupDto>> NextData(DateTime date)
         {
-            List<ImageDateTimeInfoDto> ImageDateTimeList = await _apiService.GetImagesByDateNextAsync(date.ToString("yyyy-MM-dd"));
+            List<ImageDateGroupDto> ImageDateTimeList = await _apiService.GetImagesByDateNextAsync(date.ToString("yyyy-MM-dd"));
             return ImageDateTimeList;
         }
     }

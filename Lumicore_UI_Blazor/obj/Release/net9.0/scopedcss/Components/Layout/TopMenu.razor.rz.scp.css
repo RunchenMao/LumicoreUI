@@ -51,20 +51,22 @@
 
 
 .icon-btn[b-0910i2dc19] {
-    font-size: 1.1rem;
-    width: 36px;
-    height: 36px;
+    width: 130px;
+    height: 130px;
+    border: none;
+    background: transparent; /* 按钮透明 */
+    padding: 0;
+    cursor: pointer;
     display: flex;
     align-items: center;
     justify-content: center;
-    border: none;
-    background: transparent;
-    color: #9ca3af; /* 比菜单更暗一点 */
+}
 
-    border-radius: 8px;
-    cursor: pointer;
-    /* ❗ 去掉所有动画 */
-    transition: none;
+.icon-img[b-0910i2dc19] {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    background: transparent; /* 图片容器透明 */
 }
 
     /* ❗ 完全禁用 hover 视觉变化 */

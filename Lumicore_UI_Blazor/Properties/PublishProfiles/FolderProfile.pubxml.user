@@ -2,8 +2,8 @@
 <!-- https://go.microsoft.com/fwlink/?LinkID=208121. -->
 <Project>
   <PropertyGroup>
-    <_PublishTargetUrl>C:\Project\ProjectLumicore\Page\Lumicore_UI_Blazor\bin\Release\net9.0\publish\</_PublishTargetUrl>
-    <History>True|2026-06-05T14:04:56.3090875Z||;True|2026-06-04T22:28:57.9369005+09:00||;True|2026-06-03T21:57:43.6581879+09:00||;True|2026-06-03T21:56:49.5190478+09:00||;True|2026-06-03T21:54:47.1193076+09:00||;</History>
+    <_PublishTargetUrl>C:\Git\LumicoreUI\Lumicore_UI_Blazor\bin\Release\net9.0\publish\</_PublishTargetUrl>
+    <History>True|2026-06-14T12:35:57.5318653Z||;True|2026-06-14T20:33:12.6323425+08:00||;True|2026-06-14T20:30:05.5224958+08:00||;True|2026-06-14T20:27:05.9754172+08:00||;True|2026-06-14T20:17:31.3000723+08:00||;True|2026-06-14T20:16:12.7682548+08:00||;True|2026-06-14T19:47:45.3601135+08:00||;True|2026-06-14T19:21:08.4631317+08:00||;True|2026-06-05T22:04:56.3090875+08:00||;True|2026-06-04T21:28:57.9369005+08:00||;True|2026-06-03T20:57:43.6581879+08:00||;True|2026-06-03T20:56:49.5190478+08:00||;True|2026-06-03T20:54:47.1193076+08:00||;</History>
     <LastFailureDetails />
   </PropertyGroup>
 </Project>

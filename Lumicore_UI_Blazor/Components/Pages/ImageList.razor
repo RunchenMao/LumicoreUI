@@ -7,18 +7,28 @@
         <section class="date-group">
 
             <div class="date-header">
-                @FormatDate(Group.DateTimeOriginal)
+                @FormatDate(Group.CreateDate)
             </div>
 
             <div class="image-grid">
 
-                @foreach (var image in Group.ImageMiniInfoList)
+                @foreach (var image in VisibleImages)
                 {
-                    <ImageContent Image="@image"
+                    <ImageContent ImageDisplayInfo="image"
                                   OnImageClick="HandleImageClick" />
                 }
 
             </div>
+
+            @if (VisibleCount < Group.ImageDisplayList.Count)
+            {
+                <div class="load-more-container">
+                    <button class="load-more-button"
+                            @onclick="LoadMore">
+                        加载更多
+                    </button>
+                </div>
+            }
 
         </section>
     }
@@ -28,12 +38,40 @@
 @code {
 
     [Parameter]
-    public ImageDateTimeInfoDto? Group { get; set; }
+    public ImageDateGroupDto? Group { get; set; }
 
     [Parameter]
-    public EventCallback<ImageMiniInfoDto> OnImageClick { get; set; }
+    public EventCallback<ImageDisplayInfoDto> OnImageClick { get; set; }
 
-    private async Task HandleImageClick(ImageMiniInfoDto image)
+    private const int PageSize = 20;
+
+    private int VisibleCount { get; set; } = PageSize;
+
+    private IEnumerable<ImageDisplayInfoDto> VisibleImages =>
+        Group?.ImageDisplayList.Take(VisibleCount)
+        ?? Enumerable.Empty<ImageDisplayInfoDto>();
+
+    protected override void OnParametersSet()
+    {
+        if (Group != null)
+        {
+            VisibleCount = Math.Min(
+                PageSize,
+                Group.ImageDisplayList.Count);
+        }
+    }
+
+    private void LoadMore()
+    {
+        if (Group == null)
+            return;
+
+        VisibleCount = Math.Min(
+            VisibleCount + PageSize,
+            Group.ImageDisplayList.Count);
+    }
+
+    private async Task HandleImageClick(ImageDisplayInfoDto image)
     {
         await OnImageClick.InvokeAsync(image);
     }

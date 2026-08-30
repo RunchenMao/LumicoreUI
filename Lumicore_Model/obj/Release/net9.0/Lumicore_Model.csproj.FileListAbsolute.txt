@@ -9,3 +9,15 @@ C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\Lumicore_Model
 C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\refint\Lumicore_Model.dll
 C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.pdb
 C:\Project\ProjectLumicore\Page\Lumicore_Model\obj\Release\net9.0\ref\Lumicore_Model.dll
+C:\Git\LumicoreUI\Lumicore_Model\bin\Release\net9.0\Lumicore_Model.deps.json
+C:\Git\LumicoreUI\Lumicore_Model\bin\Release\net9.0\Lumicore_Model.dll
+C:\Git\LumicoreUI\Lumicore_Model\bin\Release\net9.0\Lumicore_Model.pdb
+C:\Git\LumicoreUI\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.GeneratedMSBuildEditorConfig.editorconfig
+C:\Git\LumicoreUI\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.AssemblyInfoInputs.cache
+C:\Git\LumicoreUI\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.AssemblyInfo.cs
+C:\Git\LumicoreUI\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.csproj.CoreCompileInputs.cache
+C:\Git\LumicoreUI\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.sourcelink.json
+C:\Git\LumicoreUI\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.dll
+C:\Git\LumicoreUI\Lumicore_Model\obj\Release\net9.0\refint\Lumicore_Model.dll
+C:\Git\LumicoreUI\Lumicore_Model\obj\Release\net9.0\Lumicore_Model.pdb
+C:\Git\LumicoreUI\Lumicore_Model\obj\Release\net9.0\ref\Lumicore_Model.dll

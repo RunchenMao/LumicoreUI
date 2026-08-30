@@ -15,7 +15,7 @@
 
         @if (_data == null)
         {
-            <img src="@($"data:image/jpeg;base64,{Image?.Base64}")"
+            <img src="@($"http://192.168.1.210:5000/api/images/image?sha256={Uri.EscapeDataString(Image?.Sha256.Trim() ?? "")}")"
                  class="preview-image preview-loading" />
 
             <div class="image-info-glass loading-info">
@@ -85,7 +85,7 @@
 @code {
 
     [Parameter]
-    public ImageMiniInfoDto? Image { get; set; }
+    public ImageDisplayInfoDto? Image { get; set; }
 
     [Parameter]
     public EventCallback OnClose { get; set; }
@@ -102,7 +102,7 @@
         if (Image == null)
             return;
 
-        _data = await ViewModel.LoadData(Image.FilePath);
+        _data = await ViewModel.LoadData(Image.Sha256);
 
         await InvokeAsync(StateHasChanged);
     }

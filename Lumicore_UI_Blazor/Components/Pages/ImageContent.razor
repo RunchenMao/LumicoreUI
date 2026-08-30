@@ -1,34 +1,50 @@
 ﻿@using Lumicore_Model.Dto
 
 <div class="image-card" @onclick="OnClick">
-
-    <img loading="lazy"
-         src="@($"data:image/jpeg;base64,{Image?.Base64}")"
-         alt="@Image?.FileName" />
+    <img src="@ThumbnailUrl"
+         alt="@ImageDisplayInfo?.Lens_Type"
+         @onload="ImageLoaded"
+         @onerror="ImageLoadError" />
 
     <div class="image-overlay">
-
         <div class="image-chip">
-            @Image?.LensInfo
+            @ImageDisplayInfo?.Lens_Type
         </div>
-
     </div>
-
 </div>
 
 @code {
 
     [Parameter]
-    public ImageMiniInfoDto? Image { get; set; }
+    public ImageDisplayInfoDto? ImageDisplayInfo { get; set; }
 
     [Parameter]
-    public EventCallback<ImageMiniInfoDto> OnImageClick { get; set; }
+    public EventCallback<ImageDisplayInfoDto> OnImageClick { get; set; }
+
+    private string? ThumbnailUrl =>
+        ImageDisplayInfo?.Sha256 is string sha256 && !string.IsNullOrWhiteSpace(sha256)
+            ? $"http://192.168.1.210:5000/api/images/thumbnail?sha256={Uri.EscapeDataString(sha256.Trim())}"
+            : null;
 
     private async Task OnClick()
     {
-        if (Image != null)
+        if (ImageDisplayInfo != null)
         {
-            await OnImageClick.InvokeAsync(Image);
+            await OnImageClick.InvokeAsync(ImageDisplayInfo);
         }
+    }
+
+    private void ImageLoaded()
+    {
+        Console.WriteLine(
+            $"[IMAGE OK] {ImageDisplayInfo?.Sha256}"
+        );
+    }
+
+    private void ImageLoadError()
+    {
+        Console.WriteLine(
+            $"[IMAGE ERROR] {ImageDisplayInfo?.Sha256}"
+        );
     }
 }

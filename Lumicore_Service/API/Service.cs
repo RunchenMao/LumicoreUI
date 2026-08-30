@@ -17,7 +17,7 @@ namespace Lumicore.Services
             _apiOptions = apiOptions.Value;
             _httpClient = httpClient;
         }
-        public async Task<List<ImageDateTimeInfoDto>>
+        public async Task<List<ImageDateGroupDto>>
             GetImagesByDatePreviousAsync(string dateTime)
         {
             string apiPath = "/api/images/images-previous";
@@ -37,47 +37,29 @@ namespace Lumicore.Services
 
             response.EnsureSuccessStatusCode();
 
-            List<ImageDateTimeInfoDto>? result =
+            List<ImageDateGroupDto>? result =
                 await response.Content
-                    .ReadFromJsonAsync<List<ImageDateTimeInfoDto>>();
+                    .ReadFromJsonAsync<List<ImageDateGroupDto>>();
 
             return result ?? [];
         }
-
-        public async Task<List<ImageDateTimeInfoDto>>
-            GetImagesByDateNextAsync(string dateTime)
+        public async Task<List<ImageDateGroupDto>> GetImagesByDateNextAsync(string dateTime)
         {
-            try
-            {
-                string apiPath = "/api/images/images-next";
+            string apiPath = "/api/images/display";
 
-                string url = $"{_apiOptions.MainApi}{apiPath}";
+            string url = $"{_apiOptions.MainApi}{apiPath}?date={Uri.EscapeDataString(dateTime)}";
 
-                var formData = new MultipartFormDataContent
-            {
-                {
-                    new StringContent(dateTime),
-                    "dateTime"
-                }
-            };
+            HttpResponseMessage response = await _httpClient.GetAsync(url);
 
-                HttpResponseMessage response =
-                    await _httpClient.PostAsync(url, formData);
+            response.EnsureSuccessStatusCode();
 
-                response.EnsureSuccessStatusCode();
+            List<ImageDateGroupDto>? result =
+                await response.Content.ReadFromJsonAsync<List<ImageDateGroupDto>>();
 
-                List<ImageDateTimeInfoDto>? result =
-                    await response.Content
-                        .ReadFromJsonAsync<List<ImageDateTimeInfoDto>>();
-
-                return result ?? [];
-            }
-            catch (Exception ex)
-            {
-
-                throw;
-            }
+            return result ?? [];
         }
+        
+        //返回thumbnail用src字符串
 
         public async Task<ImageLargeInfoDto?> GetLargeImage(string path)
         {

@@ -1,6 +1,5 @@
 ﻿@using Lumicore_Model.Dto
 @using Lumicore_UI_Blazor.Components.Pages.Modal
-
 @using Lumicore_ViewModel.ImageContent
 
 @inject ImageContent_ViewModel ViewModel
@@ -30,31 +29,27 @@ else
 
 @if (_showModal && _selectedImage != null)
 {
-    <ImageSingle_Modal
-        Image="_selectedImage"
-        OnClose="CloseModal" />
+    <ImageSingle_Modal Image="_selectedImage"
+                       OnClose="CloseModal" />
 }
 
 @code {
-    public Image_Base()
-    {
-        Console.WriteLine("Constructor");
-    }
-    private List<ImageDateTimeInfoDto>? _data;
+    private List<ImageDateGroupDto>? _data;
 
     private DateTime _currentDate = DateTime.Today;
 
     private bool _showModal;
 
-    private ImageMiniInfoDto? _selectedImage;
+    private ImageDisplayInfoDto? _selectedImage;
 
     protected override async Task OnInitializedAsync()
     {
         Console.WriteLine($"Init {DateTime.Now:HH:mm:ss.fff}");
+
         _data = await ViewModel.LoadData(_currentDate);
     }
 
-    private void ShowImageModal(ImageMiniInfoDto image)
+    private void ShowImageModal(ImageDisplayInfoDto image)
     {
         _selectedImage = image;
         _showModal = true;
@@ -66,14 +61,15 @@ else
         _selectedImage = null;
     }
 
-
     private async Task Previous()
     {
         if (_data == null || !_data.Any())
             return;
 
         var maxDate = _data
-            .Select(x => DateTime.TryParse(x.DateTimeOriginal, out var dt) ? dt : (DateTime?)null)
+            .Select(x => DateTime.TryParse(x.CreateDate, out var dt)
+                ? dt
+                : (DateTime?)null)
             .Where(x => x.HasValue)
             .Max();
 
@@ -83,17 +79,12 @@ else
         var nextDate = maxDate.Value.AddDays(1);
 
         var result = await ViewModel.PreviousData(nextDate);
+
         if (result?.Any() != true)
-        {
             return;
-        }
-        if (result != null)
-        {
-            _currentDate = nextDate;
-            _data = result;
-        }
 
-
+        _currentDate = nextDate;
+        _data = result;
     }
 
     private async Task Next()
@@ -102,7 +93,9 @@ else
             return;
 
         var minDate = _data
-            .Select(x => DateTime.TryParse(x.DateTimeOriginal, out var dt) ? dt : (DateTime?)null)
+            .Select(x => DateTime.TryParse(x.CreateDate, out var dt)
+                ? dt
+                : (DateTime?)null)
             .Where(x => x.HasValue)
             .Min();
 
@@ -114,14 +107,9 @@ else
         var result = await ViewModel.NextData(nextDate);
 
         if (result?.Any() != true)
-        {
             return;
-        }
-        if (result != null)
-        {
-            _currentDate = nextDate;
-            _data = result;
-        }
 
+        _currentDate = nextDate;
+        _data = result;
     }
 }

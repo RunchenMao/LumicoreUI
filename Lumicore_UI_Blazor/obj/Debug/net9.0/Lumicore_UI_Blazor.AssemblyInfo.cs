@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Lumicore_UI_Blazor")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bc41cd71423000ece382dc275e845cacd95e38a3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e7e9346def877bf3be9d8eec689f498b1add2697")]
 [assembly: System.Reflection.AssemblyProductAttribute("Lumicore_UI_Blazor")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Lumicore_UI_Blazor")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -2,6 +2,7 @@
 using Lumicore_Service.Config;
 using Microsoft.Extensions.Options;
 using System.Net.Http.Json;
+using static System.Net.Mime.MediaTypeNames;
 
 namespace Lumicore.Services
 {
@@ -43,6 +44,8 @@ namespace Lumicore.Services
 
             return result ?? [];
         }
+
+        //开篇瀑布流
         public async Task<List<ImageDateGroupDto>> GetImagesByDateNextAsync(string dateTime)
         {
             string apiPath = "/api/images/display";
@@ -59,7 +62,7 @@ namespace Lumicore.Services
             return result ?? [];
         }
         
-        //返回thumbnail用src字符串
+        //返回thumbnail用对象
 
         public async Task<ImageLargeInfoDto?> GetLargeImage(string path)
         {
@@ -80,6 +83,15 @@ namespace Lumicore.Services
 
             return await response.Content
                 .ReadFromJsonAsync<ImageLargeInfoDto>();
+        }
+
+        //返回照片URL
+        public async Task<string> GetImageUrl(string quality,string sha256)
+        {
+            string apiPath = "/api/images/" + quality+"?sha256="+ Uri.EscapeDataString(sha256?.Trim() ?? "");
+            string Url = $"{_apiOptions.MainApi}{apiPath}";
+
+            return Url;
         }
     }
 }

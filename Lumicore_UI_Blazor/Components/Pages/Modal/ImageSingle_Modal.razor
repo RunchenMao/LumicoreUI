@@ -15,7 +15,7 @@
 
         @if (_data == null)
         {
-            <img src="@($"http://192.168.1.210:5000/api/images/image?sha256={Uri.EscapeDataString(Image?.Sha256.Trim() ?? "")}")"
+            <img src="@ImageUrl"
                  class="preview-image preview-loading" />
 
             <div class="image-info-glass loading-info">
@@ -92,6 +92,8 @@
 
     private ImageLargeInfoDto? _data;
 
+    private string ImageUrl = "";
+
     protected override void OnInitialized()
     {
         _ = LoadImageAsync();
@@ -102,6 +104,13 @@
         if (Image == null)
             return;
 
+        // 通过 ViewModel 获取图片 URL
+        ImageUrl = await ViewModel.GetImageUrl(
+            "image",
+            Image.Sha256?.Trim() ?? ""
+        );
+
+        // 获取图片详细信息
         _data = await ViewModel.LoadData(Image.Sha256);
 
         await InvokeAsync(StateHasChanged);

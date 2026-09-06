@@ -3,23 +3,26 @@
   "WorkspaceRootPath": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EF8F1ED5-4BFE-4D6B-8696-E41E04C85807}|..\\Lumicore_Service\\Lumicore_Service.csproj|c:\\git\\lumicoreui\\lumicore_service\\api\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|c:\\git\\lumicoreui\\lumicore_ui_blazor\\components\\pages\\imagecontent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|solutionrelative:components\\pages\\imagecontent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|c:\\git\\lumicoreui\\lumicore_ui_blazor\\components\\pages\\modal\\imagesingle_modal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|solutionrelative:components\\pages\\modal\\imagesingle_modal.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|c:\\git\\lumicoreui\\lumicore_ui_blazor\\components\\pages\\image_base.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|solutionrelative:components\\pages\\image_base.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{D4E5E8DC-68DA-4FC5-B20F-A01E949FCB6D}|..\\Lumicore_ViewModel\\Lumicore_ViewModel.csproj|c:\\git\\lumicoreui\\lumicore_viewmodel\\imagecontent\\imagecontent_viewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF8F1ED5-4BFE-4D6B-8696-E41E04C85807}|..\\Lumicore_Service\\Lumicore_Service.csproj|c:\\git\\lumicoreui\\lumicore_service\\api\\service.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|c:\\git\\lumicoreui\\lumicore_ui_blazor\\components\\pages\\imagelist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|solutionrelative:components\\pages\\imagelist.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|c:\\git\\lumicoreui\\lumicore_ui_blazor\\components\\pages\\imagecontent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|solutionrelative:components\\pages\\imagecontent.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+      "AbsoluteMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|c:\\git\\lumicoreui\\lumicore_ui_blazor\\components\\pages\\image_base.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|solutionrelative:components\\pages\\image_base.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{D0C06604-9E6C-474A-9241-5F3478E8948A}|Lumicore_UI_Blazor.csproj|c:\\git\\lumicoreui\\lumicore_ui_blazor\\components\\pages\\imagelist.razor.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
@@ -27,9 +30,6 @@
     },
     {
       "AbsoluteMoniker": "D:0:0:{CA2B00AF-96D4-44E5-9605-90947DCEFE80}|..\\Lumicore_Model\\Lumicore_Model.csproj|c:\\git\\lumicoreui\\lumicore_model\\dto\\imagedisplayinfodto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CA2B00AF-96D4-44E5-9605-90947DCEFE80}|..\\Lumicore_Model\\Lumicore_Model.csproj|c:\\git\\lumicoreui\\lumicore_model\\dto\\imagedategroupdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,8 +38,8 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "DockedWidth": 1018,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Bookmark",
@@ -47,26 +47,26 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "ImageList.razor.css",
-              "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\ImageList.razor.css",
-              "RelativeDocumentMoniker": "Components\\Pages\\ImageList.razor.css",
-              "ToolTip": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\ImageList.razor.css",
-              "RelativeToolTip": "Components\\Pages\\ImageList.razor.css",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-08-30T09:13:26.332Z",
+              "DocumentIndex": 2,
+              "Title": "ImageContent_ViewModel.cs",
+              "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_ViewModel\\ImageContent\\ImageContent_ViewModel.cs",
+              "RelativeDocumentMoniker": "..\\Lumicore_ViewModel\\ImageContent\\ImageContent_ViewModel.cs",
+              "ToolTip": "C:\\Git\\LumicoreUI\\Lumicore_ViewModel\\ImageContent\\ImageContent_ViewModel.cs",
+              "RelativeToolTip": "..\\Lumicore_ViewModel\\ImageContent\\ImageContent_ViewModel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAswBcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-09-06T05:53:08.11Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 0,
               "Title": "ImageContent.razor",
               "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\ImageContent.razor",
               "RelativeDocumentMoniker": "Components\\Pages\\ImageContent.razor",
               "ToolTip": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\ImageContent.razor",
               "RelativeToolTip": "Components\\Pages\\ImageContent.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAACUAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-08-29T04:33:44.862Z",
               "EditorCaption": ""
@@ -74,32 +74,19 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "ImageList.razor",
-              "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\ImageList.razor",
-              "RelativeDocumentMoniker": "Components\\Pages\\ImageList.razor",
-              "ToolTip": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\ImageList.razor",
-              "RelativeToolTip": "Components\\Pages\\ImageList.razor",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-08-30T12:53:04.478Z",
+              "Title": "Service.cs",
+              "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_Service\\API\\Service.cs",
+              "RelativeDocumentMoniker": "..\\Lumicore_Service\\API\\Service.cs",
+              "ToolTip": "C:\\Git\\LumicoreUI\\Lumicore_Service\\API\\Service.cs",
+              "RelativeToolTip": "..\\Lumicore_Service\\API\\Service.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAQwFsAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-27T13:33:55.35Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ImageSingle_Modal.razor",
-              "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\Modal\\ImageSingle_Modal.razor",
-              "RelativeDocumentMoniker": "Components\\Pages\\Modal\\ImageSingle_Modal.razor",
-              "ToolTip": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\Modal\\ImageSingle_Modal.razor",
-              "RelativeToolTip": "Components\\Pages\\Modal\\ImageSingle_Modal.razor",
-              "ViewState": "AgIAAFkAAAAAAAAAAAAiwGgAAAAgAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-08-29T03:11:43.005Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Image_Base.razor",
               "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\Image_Base.razor",
               "RelativeDocumentMoniker": "Components\\Pages\\Image_Base.razor",
@@ -107,24 +94,35 @@
               "RelativeToolTip": "Components\\Pages\\Image_Base.razor",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAHIAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2026-08-25T13:59:21.17Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-08-25T13:59:21.17Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "ImageDateGroupDto.cs",
-              "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_Model\\Dto\\ImageDateGroupDto.cs",
-              "RelativeDocumentMoniker": "..\\Lumicore_Model\\Dto\\ImageDateGroupDto.cs",
-              "ToolTip": "C:\\Git\\LumicoreUI\\Lumicore_Model\\Dto\\ImageDateGroupDto.cs",
-              "RelativeToolTip": "..\\Lumicore_Model\\Dto\\ImageDateGroupDto.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-29T04:23:21.542Z"
+              "DocumentIndex": 4,
+              "Title": "ImageList.razor",
+              "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\ImageList.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\ImageList.razor",
+              "ToolTip": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\ImageList.razor",
+              "RelativeToolTip": "Components\\Pages\\ImageList.razor",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAgAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-30T12:53:04.478Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
+              "Title": "ImageList.razor.css",
+              "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\ImageList.razor.css",
+              "RelativeDocumentMoniker": "Components\\Pages\\ImageList.razor.css",
+              "ToolTip": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\ImageList.razor.css",
+              "RelativeToolTip": "Components\\Pages\\ImageList.razor.css",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAmwCwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-08-30T09:13:26.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "ImageDisplayInfoDto.cs",
               "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_Model\\Dto\\ImageDisplayInfoDto.cs",
               "RelativeDocumentMoniker": "..\\Lumicore_Model\\Dto\\ImageDisplayInfoDto.cs",
@@ -133,24 +131,30 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-08-29T03:57:09.275Z"
-            },
+            }
+          ]
+        },
+        {
+          "DockedWidth": 604,
+          "SelectedChildIndex": 0,
+          "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Service.cs",
-              "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_Service\\API\\Service.cs",
-              "RelativeDocumentMoniker": "..\\Lumicore_Service\\API\\Service.cs",
-              "ToolTip": "C:\\Git\\LumicoreUI\\Lumicore_Service\\API\\Service.cs",
-              "RelativeToolTip": "..\\Lumicore_Service\\API\\Service.cs",
-              "ViewState": "AgIAACoAAAAAAAAAAAAgwD0AAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-08-27T13:33:55.35Z",
+              "DocumentIndex": 1,
+              "Title": "ImageSingle_Modal.razor",
+              "DocumentMoniker": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\Modal\\ImageSingle_Modal.razor",
+              "RelativeDocumentMoniker": "Components\\Pages\\Modal\\ImageSingle_Modal.razor",
+              "ToolTip": "C:\\Git\\LumicoreUI\\Lumicore_UI_Blazor\\Components\\Pages\\Modal\\ImageSingle_Modal.razor",
+              "RelativeToolTip": "Components\\Pages\\Modal\\ImageSingle_Modal.razor",
+              "ViewState": "AgIAAFwAAAAAAAAAAAAmwG0AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-29T03:11:43.005Z",
               "EditorCaption": ""
             }
           ]
         },
         {
-          "DockedWidth": 1422,
+          "DockedWidth": 1035,
           "SelectedChildIndex": -1,
           "Children": [
             {

@@ -22,5 +22,11 @@ namespace Lumicore_ViewModel.ImageContent
             ImageLargeInfoDto imageLargeInfo = await _apiService.GetLargeImage(path);
             return imageLargeInfo;
         }
+
+        public async Task<string> GetImageUrl(string quality, string sha256)
+        {
+            string Url = await _apiService.GetImageUrl(quality, sha256);
+            return Url;
+        }
     }
 }

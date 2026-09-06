@@ -28,5 +28,11 @@ namespace Lumicore_ViewModel.ImageContent
             List<ImageDateGroupDto> ImageDateTimeList = await _apiService.GetImagesByDateNextAsync(date.ToString("yyyy-MM-dd"));
             return ImageDateTimeList;
         }
+
+        public async Task<string> GetImageUrl(string quality, string sha256)
+        {
+            string Url = await _apiService.GetImageUrl(quality, sha256);
+            return Url;
+        }
     }
 }
